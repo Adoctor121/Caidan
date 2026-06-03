@@ -1,0 +1,8 @@
+﻿{
+  "name": "family-menu-app",
+  "version": "1.0.0",
+  "description": "家庭点菜本 - 全栈应用",
+  "scripts": {
+    "start": "cd backend && node server.js"
+  }
+}
